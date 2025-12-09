@@ -136,4 +136,33 @@ Thumbs.db
 .azure/
 
 # Local configuration files (contains PAT tokens)
-.azure-devops.json
+.azure-devops.jsonlevel.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.tar.gz
+.parcel-cache/
+.next/
+out/
+.nuxt/
+*_request_body.json
+api_id.txt
+logo_prompt.txt
